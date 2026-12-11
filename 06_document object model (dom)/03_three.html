@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    // we have to create div its id, classs , write text inside it and at last make it so it seen in screen also not just in console section
+
+    const div = document.createElement('div')
+    console.log(div);// div tag ban gaya kuch bhi bana sakte hai jaise h1 but wo abhi screen mai show nahi hoga 
+    div.className = "main"
+    div.id = Math.round(Math.random() * 10 + 1) // Math.random() se general 0.  some no. aayega usse 10 se multlipy and +1 kara taki no. 0 se bada aaye usse integer ke liye math.round use kara
+    div.setAttribute("title", "generated title")
+    div.style.backgroundColor = "green"
+    div.style.padding = "12px"
+
+    div.innerText = "Himanshu Tiwari"// use for insert text
+
+    const addText = document.createTextNode("  Himanshu Tiwari")
+    div.appendChild(addText)// also use for inser text
+
+    document.body.appendChild(div)// now div screen pe bhi visual hoga , abhi tak khali hamme console pe dikh raha tha ki ek div bana hai lekin show nahi ho raha tha
+    
+</script>
+</html>

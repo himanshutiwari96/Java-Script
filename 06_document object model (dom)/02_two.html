@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM | Chai aur code</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <div class="parent">
+
+        <!-- this is a comment -->
+        <div class="day">Monday</div>
+        <div class="day">Tuesday</div>
+        <div class="day">Wednesday</div>
+        <div class="day">Thursday</div>
+    </div>
+</body>
+<script>// file ko inspect karke console mai jao 
+const parent = document.querySelector('.parent')
+console.log(parent); //ye complete code dega
+console.log(parent.children);// isme html collection mill raha hai(ARRAY LIKE)
+console.log(parent.children[1].innerHTML);
+
+for (let i = 0; i < parent.children.length; i++) {
+    console.log(parent.children[i]);    
+}// isme comlete div ayyega
+for (let i = 0; i < parent.children.length; i++) {
+    console.log(parent.children[i].innerHTML);    
+}// inner.HTML use karne se khali text aayega
+
+parent.children[1].style.color = "orange";
+// move from parent to child
+console.log(parent.firstElementChild);// monday ka div aayega
+console.log(parent.lastElementChild);// thursday ka div aayega
+// move from child to parent
+const dayOne = document.querySelector(".day")
+console.log(dayOne);
+console.log(dayOne.parentElement);// complete parent code
+console.log(dayOne.nextElementSibling); // monday ka sibling tuesday
+
+console.log("NODES: ", parent.childNodes);
+// 11 nodes show hongi but hamne toh 4 day likhe hai , java script haar break ko count karta hai but lagatar agar bhot break aaye toh wo ek hi count honde . agar kuch comments mai likha hai toh use bhi count kaar leta hai 
+// break, comment text, break, day1, break, day2, break, day3, break, day4, break
+// starting break or comment text se phele alag alag count nahi honge
+
+</script>
+</html>
